@@ -6,8 +6,13 @@
 
 Currently, schema evolution is supported only for POJO and Avro types. Therefore, if you care about schema evolution for state, it is currently recommended to always use either Pojo or Avro for state data types.
 
+Note that Scala Case classes are not POJOs.
+
 * https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/fault-tolerance/serialization/schema_evolution/
 * https://issues.apache.org/jira/browse/FLINK-10896
+* https://github.com/immerok/recipes/tree/main/kryo-migration
+* https://stackoverflow.com/questions/64497904/state-schema-evolution-with-pojos
+* https://stackoverflow.com/questions/64704634/flink-schema-evolution-not-working-for-pojo-class
 
 ## Connectors
 
