@@ -17,6 +17,4 @@ We use StreamingFileSink to dump data from Kafka to HDFS. The file name on HDFS 
 
 * [FLINK-23725: HadoopFsCommitter, file rename failure](https://issues.apache.org/jira/browse/FLINK-23725)
 * https://www.jianshu.com/p/ddb0593a1594
-* 
-
-
+* https://github.com/apache/hadoop/blob/b6d19718204af02da6e2ed0b83d5936824371fc0/hadoop-hdfs-project/hadoop-hdfs-client/src/main/java/org/apache/hadoop/hdfs/protocol/ClientProtocol.java#L520
