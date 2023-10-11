@@ -9,3 +9,14 @@ Currently, schema evolution is supported only for POJO and Avro types. Therefore
 * https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/fault-tolerance/serialization/schema_evolution/
 * https://issues.apache.org/jira/browse/FLINK-10896
 
+## Connectors
+
+### StreamingFileSink
+
+We use StreamingFileSink to dump data from Kafka to HDFS. The file name on HDFS is like part-<subtaskIndex>-<partFileIndex>. Information about partFileIndex will be saved inside savepoint. When restarting from savepoint, the information about partFileIndex will be used to create new inprogress part files. If the savepoint is relatively old, the partFileIndex will be the same as existing complete files. On checkpointing, inprogress files are renamed to complete files. Flink has a bug that it invokes FileSystem.rename and supposes it will throw Exception if the complete file already exists. Actually FileSystem.rename for DistributedFileSystem will return false instead of throw Exception if rename fails. Thus Flink silently ignore rename failure and fails to move inprogress files to complete files. Since Spark does not read inprogress files which starts with ".", this leads to data loss.
+
+* [FLINK-23725: HadoopFsCommitter, file rename failure](https://issues.apache.org/jira/browse/FLINK-23725)
+* https://www.jianshu.com/p/ddb0593a1594
+* 
+
+
