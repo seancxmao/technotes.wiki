@@ -1,5 +1,10 @@
 # Kafka
 
+## General
+
+* https://www.confluent.io/blog/5-things-every-kafka-developer-should-know
+
+
 ## Transaction
 
 * https://www.confluent.io/blog/transactional-systems-with-apache-kafka/
@@ -32,6 +37,7 @@ https://hashedin.com/blog/re-balance-your-kafka-cluster/
 
 * https://sematext.com/blog/kafka-metrics-to-monitor/
 
+## MirrorMaker
 
-
+* https://aiven.io/blog/5-reasons-why-you-should-be-using-mirrormaker-2
 
