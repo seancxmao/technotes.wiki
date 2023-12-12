@@ -30,6 +30,9 @@ https://hashedin.com/blog/re-balance-your-kafka-cluster/
 ### Client (Consumer and Producer)
 
 
+## Resilience and Disaster Recovery
+
+* https://innovation.ebayinc.com/tech/engineering/resiliency-and-disaster-recovery-with-kafka/
 
 ## Monitoring
 
