@@ -26,7 +26,13 @@ We use StreamingFileSink to dump data from Kafka to HDFS. The file name on HDFS 
 
 ### Kafka Connector
 
+flink job fail because of kafka producer create fail of "javax.management.InstanceAlreadyExistsException"
+
 * https://issues.apache.org/jira/browse/FLINK-8093
+
+FlinkKafkaConsumer同groupId消费问题深入分析
+
+* https://guosmilesmile.github.io/2021/05/16/FlinkKafkaConsumer%E5%90%8CgroupId%E6%B6%88%E8%B4%B9%E9%97%AE%E9%A2%98%E6%B7%B1%E5%85%A5%E5%88%86%E6%9E%90/
 
 
 ## Monitoring and Alerting
