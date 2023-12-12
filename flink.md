@@ -23,3 +23,23 @@ We use StreamingFileSink to dump data from Kafka to HDFS. The file name on HDFS 
 * [FLINK-23725: HadoopFsCommitter, file rename failure](https://issues.apache.org/jira/browse/FLINK-23725)
 * https://www.jianshu.com/p/ddb0593a1594
 * https://github.com/apache/hadoop/blob/b6d19718204af02da6e2ed0b83d5936824371fc0/hadoop-hdfs-project/hadoop-hdfs-client/src/main/java/org/apache/hadoop/hdfs/protocol/ClientProtocol.java#L520
+
+### Kafka Connector
+
+* https://issues.apache.org/jira/browse/FLINK-8093
+
+
+## Misc
+
+### Rate limit
+
+* http://apache-flink-user-mailing-list-archive.2336050.n4.nabble.com/Flink-operator-throttle-td35133.html
+* https://stackoverflow.com/questions/47228544/dynamically-throttle-flink-kafka-sources
+* http://apache-flink-user-mailing-list-archive.2336050.n4.nabble.com/Rate-limit-processing-td11174.html#a11315
+* http://apache-flink-mailing-list-archive.1008284.n3.nabble.com/Ratelimiting-in-the-Flink-Kafka-connector-td26581.html
+* http://apache-flink-user-mailing-list-archive.2336050.n4.nabble.com/Rate-limit-processing-td11174.html
+* http://apache-flink-mailing-list-archive.1008284.n3.nabble.com/Ratelimiting-in-the-Flink-Kafka-connector-td26581.html#a26716
+* https://github.com/google/guava/blob/master/guava/src/com/google/common/util/concurrent/RateLimiter.java
+* https://www.alibabacloud.com/blog/detailed-explanation-of-guava-ratelimiters-throttling-mechanism_594820
+* https://www.baeldung.com/guava-rate-limiter
+
