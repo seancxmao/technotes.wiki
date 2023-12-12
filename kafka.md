@@ -1,5 +1,12 @@
 # Kafka
 
+## Transaction
+
+* https://www.confluent.io/blog/transactional-systems-with-apache-kafka/
+* https://www.confluent.io/blog/transactions-apache-kafka/
+* https://www.confluent.io/blog/exactly-once-semantics-are-possible-heres-how-apache-kafka-does-it/
+* http://mail-archives.apache.org/mod_mbox/kafka-users/201810.mbox/%3C7a242a4f-b284-c5af-52bf-2786194dc556@clarus.tech%3E
+
 ## Performance Tuning
 
 ### Compression
