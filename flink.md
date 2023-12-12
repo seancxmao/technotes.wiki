@@ -29,6 +29,10 @@ We use StreamingFileSink to dump data from Kafka to HDFS. The file name on HDFS 
 * https://issues.apache.org/jira/browse/FLINK-8093
 
 
+## Monitoring and Alerting
+
+* https://www.alibabacloud.com/blog/metrics-principles-and-practices-flink-advanced-tutorials_596634
+
 ## Misc
 
 ### Rate limit
