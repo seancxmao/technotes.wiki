@@ -31,6 +31,7 @@ https://hashedin.com/blog/re-balance-your-kafka-cluster/
 
 * https://kafka.apache.org/documentation/#consumerconfigs
 * https://kafka.apache.org/documentation/#producerconfigs
+* https://learning.oreilly.com/library/view/kafka-the-definitive/9781491936153/ch04.html#idm45788273524792
 * https://newrelic.com/blog/best-practices/kafka-best-practices
 * https://strimzi.io/blog/2021/01/07/consumer-tuning/
 * https://strimzi.io/blog/2020/10/15/producer-tuning/
