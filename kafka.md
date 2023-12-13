@@ -29,6 +29,10 @@ https://hashedin.com/blog/re-balance-your-kafka-cluster/
 
 ### Client (Consumer and Producer)
 
+* https://newrelic.com/blog/best-practices/kafka-best-practices
+* https://strimzi.io/blog/2021/01/07/consumer-tuning/
+* https://strimzi.io/blog/2020/10/15/producer-tuning/
+* https://medium.com/@rinu.gour123/kafka-performance-tuning-ways-for-kafka-optimization-fdee5b19505b
 
 ## Resilience and Disaster Recovery
 
