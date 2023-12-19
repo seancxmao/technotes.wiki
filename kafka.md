@@ -108,6 +108,34 @@ Valid Values:	[-1,...]
 Importance:	medium
 ```
 
+## Send large messages
+
+### broker side
+
+It is recommended to leave the max message size default for the Kafka brokers and only override this at the topic level through topic-level configurations. The broker-side setting is message.max.bytesand the topic-side setting is max.message.bytes.
+
+* max.message.bytes
+
+You must also set the setting replica.fetch.max.bytes=10485880 so that your brokers can replicate the large messages correctly. This setting can only be set in the Kafka config files server.properties and must require a broker restart.
+
+* replica.fetch.max.bytes
+
+### Consumer Side
+
+You must also change the max.partition.fetch.bytes configuration on the consumer side and your consumer clients. If this value is smaller than message.max.bytes the consumer will fail to fetch these messages and will get stuck on processing, which is very undesirable.
+
+* max.partition.fetch.bytes
+
+### Producer side
+
+You must change the property max.request.size producer-side to ensure large messages can be sent.
+
+* max.request.size
+
+### References
+
+* https://www.conduktor.io/kafka/how-to-send-large-messages-in-apache-kafka/
+
 ## Resilience and Disaster Recovery
 
 * https://innovation.ebayinc.com/tech/engineering/resiliency-and-disaster-recovery-with-kafka/
