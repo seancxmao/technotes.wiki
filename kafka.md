@@ -135,6 +135,7 @@ You must change the property max.request.size producer-side to ensure large mess
 ### References
 
 * https://www.conduktor.io/kafka/how-to-send-large-messages-in-apache-kafka/
+* https://stackoverflow.com/questions/54193852/is-this-possible-producer-batch-size-max-request-size-broker-max-message-by
 
 ## Resilience and Disaster Recovery
 
