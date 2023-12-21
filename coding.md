@@ -25,4 +25,9 @@ References:
 * https://source.android.com/docs/setup/contribute/code-style
 * https://source.android.com/docs/setup/contribute/respectful-code
 
+## Doc style
 
+### Word
+
+* https://developers.google.com/style/word-list#master
+* https://developers.google.com/style/word-list#slave
