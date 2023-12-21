@@ -34,6 +34,8 @@ References:
 
 ## Flink
 
+Flink uses [Spotless](https://github.com/diffplug/spotless/tree/main/plugin-maven) together with [google-java-format](https://github.com/google/google-java-format) to format the Java code. For Scala, it uses Spotless with [scalafmt](https://scalameta.org/scalafmt/).
+
 * https://flink.apache.org/how-to-contribute/code-style-and-quality-formatting/
 * https://nightlies.apache.org/flink/flink-docs-stable/docs/flinkdev/ide_setup/
 
