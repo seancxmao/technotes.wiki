@@ -31,3 +31,13 @@ References:
 
 * https://developers.google.com/style/word-list#master
 * https://developers.google.com/style/word-list#slave
+
+## Flink
+
+* https://flink.apache.org/how-to-contribute/code-style-and-quality-formatting/
+* https://nightlies.apache.org/flink/flink-docs-stable/docs/flinkdev/ide_setup/
+
+
+## Spark
+
+
