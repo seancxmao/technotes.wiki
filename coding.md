@@ -43,4 +43,11 @@ Flink uses [Spotless](https://github.com/diffplug/spotless/tree/main/plugin-mave
 
 ## Spark
 
+Please follow the style of the existing codebase.
+
+* For Python code, Apache Spark follows [PEP 8](http://legacy.python.org/dev/peps/pep-0008/) with one exception: lines can be up to 100 characters in length, not 79.
+* For R code, Apache Spark follows [Google’s R Style Guide](https://google.github.io/styleguide/Rguide.xml) with three exceptions: lines can be up to 100 characters in length, not 80, there is no limit on function name but it has a initial lower case latter and S4 objects/methods are allowed.
+* For Java code, Apache Spark follows [Oracle’s Java code conventions](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and Scala guidelines below. The latter is preferred.
+* For Scala code, Apache Spark follows the official [Scala style guide](http://docs.scala-lang.org/style/) and [Databricks Scala guide](https://github.com/databricks/scala-style-guide). The latter is preferred. To format Scala code, run ./dev/scalafmt prior to submitting a PR.
+
 * https://spark.apache.org/contributing.html
