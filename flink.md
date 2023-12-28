@@ -14,6 +14,18 @@ Note that Scala Case classes are not POJOs.
 * https://stackoverflow.com/questions/64497904/state-schema-evolution-with-pojos
 * https://stackoverflow.com/questions/64704634/flink-schema-evolution-not-working-for-pojo-class
 
+### TTL
+
+Based on what it says in [FLIP-25](https://cwiki.apache.org/confluence/display/FLINK/FLIP-25%3A+Support+User+State+TTL+Natively), StateTTL is only for keyed state.
+
+Items stored in BroadcastState can only be written or cleared in the processBroadcastElement method of a BroadcastProcessFunction (or Keyed BroadcastProcessFunction) -- which means you'll have to do it as part of handling the receipt of another broadcast element. And you need to take care to use exactly the same logic in all of the parallel instances, as Flink expects every instance to be consistent about the contents of BroadcastState, and strange things could result if you do anything non-deterministic or instance-specific here.
+
+One solution would be to broadcast stream records that are interpreted by the recipients as commands to expire earlier records from the broadcast state.
+
+References:
+
+* https://stackoverflow.com/questions/57424622/does-flink-support-state-ttl-for-broadcaststate
+
 ## Connectors
 
 ### StreamingFileSink
