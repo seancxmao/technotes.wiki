@@ -48,6 +48,7 @@ References:
 
 * https://www.heatware.net/java/top-5-java-distributions/
 * https://medium.com/notes-for-geeks/java-home-and-java-home-on-macos-f246cab643bd
+* https://mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/
 * https://erwinschleier.medium.com/install-jdk-8-and-setup-java-home-on-mac-m1-1b0ea243b05a
 * https://github.com/jenv/jenv
 * https://www.jenv.be/
