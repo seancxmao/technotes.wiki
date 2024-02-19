@@ -1,10 +1,13 @@
 # macOS
 
+## OS
+
+* https://en.wikipedia.org/wiki/Apple_silicon
+
 ## Brew
 
 
 * https://nitinmahesh.com/2016/02/15/homebrew-behind-a-proxy/
-
 
 
 ## Java
