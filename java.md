@@ -1,5 +1,10 @@
 # Java
 
+## Versions and Features
+
+* https://www.marcobehler.com/guides/a-guide-to-java-versions-and-features
+* https://dzone.com/articles/a-guide-to-java-versions-and-features
+
 ## JVM
 
 
