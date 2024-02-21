@@ -1,5 +1,10 @@
 # Flink
 
+## Dev Setup
+
+* https://nightlies.apache.org/flink/flink-docs-release-1.19/docs/flinkdev/building/
+* https://nightlies.apache.org/flink/flink-docs-release-1.19/docs/flinkdev/ide_setup/
+
 ## Flink Versions
 
 * https://cwiki.apache.org/confluence/display/FLINK/2.0+Release
