@@ -14,8 +14,20 @@ mvn -B archetype:generate \
   -DarchetypeCatalog=internal
 ```
 
-## Skills
+## Features
+
+### Parallel builds
 
 References:
 
 * https://cwiki.apache.org/confluence/display/MAVEN/Parallel+builds+in+Maven+3
+
+### optional dependencies
+
+* https://maven.apache.org/guides/introduction/introduction-to-optional-and-excludes-dependencies.html
+* https://www.baeldung.com/maven-optional-dependency
+* https://stackoverflow.com/questions/40393098/when-to-use-optional-dependencies-and-when-to-use-provided-scope
+
+
+
+
