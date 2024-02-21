@@ -72,7 +72,7 @@ FlinkKafkaConsumer同groupId消费问题深入分析
 
 ## Java and Scala
 
-* 
+* [Support Java 17 (LTS)](https://issues.apache.org/jira/browse/FLINK-15736)
 * https://flink.apache.org/2022/02/22/scala-free-in-one-fifteen/
 * https://cwiki.apache.org/confluence/display/FLINK/FLIP-265+Deprecate+and+remove+Scala+API+support
 * [Remove all Scala APIs](https://issues.apache.org/jira/browse/FLINK-29741)
