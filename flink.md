@@ -2,8 +2,13 @@
 
 ## Dev Setup
 
+```
+./mvnw clean install -DskipTests -Dfast -Pskip-webui-build -T 1C
+```
+
 * https://nightlies.apache.org/flink/flink-docs-release-1.19/docs/flinkdev/building/
 * https://nightlies.apache.org/flink/flink-docs-release-1.19/docs/flinkdev/ide_setup/
+* https://nightlies.apache.org/flink/flink-docs-release-1.19/docs/flinkdev/ide_setup/#compilation-fails-with-package-sunmisc-does-not-exist
 
 ## Flink Versions
 
