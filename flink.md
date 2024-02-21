@@ -65,3 +65,9 @@ FlinkKafkaConsumer同groupId消费问题深入分析
 * https://www.alibabacloud.com/blog/detailed-explanation-of-guava-ratelimiters-throttling-mechanism_594820
 * https://www.baeldung.com/guava-rate-limiter
 
+## Java and Scala
+
+* 
+* https://flink.apache.org/2022/02/22/scala-free-in-one-fifteen/
+* https://cwiki.apache.org/confluence/display/FLINK/FLIP-265+Deprecate+and+remove+Scala+API+support
+
