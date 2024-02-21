@@ -13,3 +13,9 @@ mvn -B archetype:generate \
   -Dpackage=com.example.test \
   -DarchetypeCatalog=internal
 ```
+
+## Skills
+
+References:
+
+* https://cwiki.apache.org/confluence/display/MAVEN/Parallel+builds+in+Maven+3
