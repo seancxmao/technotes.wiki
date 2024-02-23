@@ -43,6 +43,12 @@ References:
 
 ## Connectors
 
+## General
+
+* [FLIP-27: Refactor Source Interface](https://cwiki.apache.org/confluence/display/FLINK/FLIP-27%3A+Refactor+Source+Interface)
+* [FLIP-143: Unified Sink API](https://cwiki.apache.org/confluence/display/FLINK/FLIP-143%3A+Unified+Sink+API)
+
+
 ### StreamingFileSink
 
 We use StreamingFileSink to dump data from Kafka to HDFS. The file name on HDFS is like part-<subtaskIndex>-<partFileIndex>. Information about partFileIndex will be saved inside savepoint. When restarting from savepoint, the information about partFileIndex will be used to create new inprogress part files. If the savepoint is relatively old, the partFileIndex will be the same as existing complete files. On checkpointing, inprogress files are renamed to complete files. Flink has a bug that it invokes FileSystem.rename and supposes it will throw Exception if the complete file already exists. Actually FileSystem.rename for DistributedFileSystem will return false instead of throw Exception if rename fails. Thus Flink silently ignore rename failure and fails to move inprogress files to complete files. Since Spark does not read inprogress files which starts with ".", this leads to data loss.
@@ -99,3 +105,7 @@ In 1.18 release notes: October 24, 2023
 * [Replace Akka by Pekko](https://issues.apache.org/jira/browse/FLINK-32468)
 * https://flink.apache.org/2023/10/24/announcing-the-release-of-apache-flink-1.18/#apache-pekko-instead-of-akka
 
+## SDK/API
+
+* [FLIP-131: Consolidate the user-facing Dataflow SDKs/APIs (and deprecate the DataSet API)](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=158866741)
+* [FLIP-265 Deprecate and remove Scala API support](https://cwiki.apache.org/confluence/display/FLINK/FLIP-265+Deprecate+and+remove+Scala+API+support)
