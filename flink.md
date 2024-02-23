@@ -90,3 +90,9 @@ FlinkKafkaConsumer同groupId消费问题深入分析
 * https://cwiki.apache.org/confluence/display/FLINK/FLIP-265+Deprecate+and+remove+Scala+API+support
 * [Remove all Scala APIs](https://issues.apache.org/jira/browse/FLINK-29741)
 
+## RPC
+
+* [Replace Akka by gRPC-based RPC implementation](https://issues.apache.org/jira/browse/FLINK-29281)
+* [Replace Akka by Pekko](https://issues.apache.org/jira/browse/FLINK-32468)
+
+
