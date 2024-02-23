@@ -91,8 +91,11 @@ FlinkKafkaConsumer同groupId消费问题深入分析
 * [Remove all Scala APIs](https://issues.apache.org/jira/browse/FLINK-29741)
 
 ## RPC
+In 1.18 release notes: October 24, 2023
+
+> A year ago, [Lightbend announced](https://flink.apache.org/2022/09/08/regarding-akkas-licensing-change/) changing the license of future versions of Akka (2.7+) from Apache 2.0 to BSL. It was also announced that Akka 2.6, the version that Apache Flink uses, would receive security updates and critical bug fixes until September of 2023. As September 2023 was approaching, we decided to switch from Akka to [Apache Pekko](https://pekko.apache.org/) (incubating). Apache Pekko (incubating) is a fork of Akka 2.6.x, prior to the Akka project’s adoption of the Business Source License. Pekko recently released Apache Pekko 1.0.1-incubating, which enabled us to already use it in Flink 1.18 - just in time. While our mid-term plan is to drop the dependency on Akka or Pekko altogether (see [FLINK-29281](https://issues.apache.org/jira/browse/FLINK-29281)), the switch to Pekko presents a good short-term solution and ensures that the Apache Pekko and Apache Flink Community can address critical bug fixes and security vulnerabilities throughout our software supply chain.
 
 * [Replace Akka by gRPC-based RPC implementation](https://issues.apache.org/jira/browse/FLINK-29281)
 * [Replace Akka by Pekko](https://issues.apache.org/jira/browse/FLINK-32468)
-
+* https://flink.apache.org/2023/10/24/announcing-the-release-of-apache-flink-1.18/#apache-pekko-instead-of-akka
 
