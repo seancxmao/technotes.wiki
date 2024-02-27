@@ -2,16 +2,16 @@
 
 ## Tools
 
-### Docs
+### Documenting
 
-* Github Pages
+* Github Pages (Y)
 
 ### Diagramming
 
-* StarUML
-* draw.io
-* Lucidchart
-* Omnigraffle
+* StarUML (Y)
+* draw.io (Y)
+* Lucidchart (N)
+* Omnigraffle (N)
 
 ## Jekyll
 
