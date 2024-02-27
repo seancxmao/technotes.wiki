@@ -18,9 +18,10 @@
 the most reliable solution is to use a version manager, specifically chruby and ruby-install.
 
 ```
-$> brew install chruby ruby-install
-$> ruby-install ruby
+$ brew install chruby ruby-install
+$ ruby-install ruby
 Successfully installed ruby 3.3.0 into ~/.rubies/ruby-3.3.0
+$ gem install bundler jekyll
 ```
 
 * https://www.moncefbelyamani.com/how-to-install-jekyll-on-a-mac-the-easy-way/
