@@ -115,4 +115,5 @@ In 1.18 release notes: October 24, 2023
 * [FLIP-60: Restructure the Table API & SQL documentation](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=127405685)
 * [FLIP-133: Rework PyFlink Documentation](https://cwiki.apache.org/confluence/display/FLINK/FLIP-133%3A+Rework+PyFlink+Documentation)
 * [FLIP-157: Migrate Flink Documentation from Jekyll to Hugo](https://cwiki.apache.org/confluence/display/FLINK/FLIP-157%3A+Migrate+Flink+Documentation+from+Jekyll+to+Hugo)
+* [Document FLIP-366: Support standard YAML for FLINK configuration](https://issues.apache.org/jira/browse/FLINK-34247)
 
